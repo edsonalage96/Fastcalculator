@@ -1,0 +1,12 @@
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Ficheiros de compilação pesados do Reflex Web
+.web/
+assets/
+
+# Ficheiros de configuração local do ambiente e logs
+*.log
+.env
+.reflex/
